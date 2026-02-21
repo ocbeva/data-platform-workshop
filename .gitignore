@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Project specific
+flink_job/lib/
+*.jar
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+*.tfvars
+!.tfvars.example
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Airflow
+airflow/airflow.cfg
+airflow/airflow.db
+airflow/logs/
+airflow/unittests.cfg
+airflow/webserver_config.py
+
+# Docker
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Secrets
+credentials.json
+*.key
+*.pem
+*.private
+service-account.json
